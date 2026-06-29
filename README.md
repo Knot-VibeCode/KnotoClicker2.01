@@ -1,5 +1,5 @@
 
-## KNOTO CLICKER
+## KNOTO CLICKER clickerknot.netlify.app
 
 **Бесконечная кликер-игра с механикой перерождения, мини-играми и достижениями.**
 
@@ -305,6 +305,6 @@ RebirthCoins = floor((maxKnotoCoins / 5 000 000) ^ 0.5)
 **Версия:** 1.0  
 **Платформа:** Web (Один HTML-файл)  
 **Движок:** Vanilla JavaScript (без фреймворков)
-**Сайт:** 
+**Сайт:** clickerknot.netlify.app
 
 ---
